@@ -1,0 +1,7 @@
+models/
+voices/
+data/
+__pycache__/
+*.onnx
+*.zip
+.env
