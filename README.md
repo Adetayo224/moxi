@@ -1,13 +1,21 @@
-# Delibot Robot
+# Moxi
 
-A mobile robot with an animated face, offline voice conversation, lidar mapping and navigation, and a servo operated compartment. This repository shows the current stage of the robot, which is the base for an emotion aware companion robot built with the Arduino UNO R4 WiFi.
+Moxi is a mobile companion robot that reads how you feel and responds with words, facial expressions and movement. It keeps people company while they work or live alone, reminds them to take their medicine, and brings small items to them in its compartment.
+
+This repository shows Moxi at its current stage, and is being extended with an Arduino UNO R4 WiFi for the Hackster Emotion in Motion contest.
 
 ## Current features
 - Animated eyes and talking mouth on a 5 inch screen
-- Offline wake word ("Hey Delibot") and voice replies (Vosk and Piper)
+- Offline wake word and voice replies (Vosk and Piper)
 - Lidar mapping, named places and navigation by voice
-- PS4 controller driving and web control page
+- PS4 controller driving and a web control page
 - Servo operated compartment lid
+
+## Coming next
+- Facial expression recognition with the camera
+- Emotional movement, head tilt and nod, and LED matrix moods driven by the Arduino UNO R4 WiFi
+- Touch and personal space reactions
+- Medicine reminders and item delivery
 
 ## Bill of Materials
 | Part | Qty | Purpose |
@@ -28,3 +36,6 @@ A mobile robot with an animated face, offline voice conversation, lidar mapping 
 | Battery pack and voltage regulators | 1 | Power |
 | 3D printed chassis and body | 1 | Structure |
 | PS4 wireless controller | 1 | Manual control |
+
+## Author
+Saka Adetayo Muhammed, Samfred Robotics, Ogbomoso, Nigeria. Portfolio: https://adetayosaka.vercel.app/
