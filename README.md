@@ -4,6 +4,9 @@ Moxi is a mobile companion robot that reads how you feel and responds with words
 
 This repository shows Moxi at its current stage, and is being extended with an Arduino UNO R4 WiFi for the Hackster Emotion in Motion contest.
 
+## Demo video
+[![Watch Moxi on YouTube](https://img.youtube.com/vi/hZv5Vih0tvo/hqdefault.jpg)](https://youtu.be/hZv5Vih0tvo)
+
 ## Current features
 - Animated eyes and talking mouth on a 5 inch screen
 - Offline wake word and voice replies (Vosk and Piper)
